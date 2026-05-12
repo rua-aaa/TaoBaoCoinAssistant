@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    颜色资源文件
+    定义应用使用的所有颜色
+-->
+<resources>
+    <!-- 主色调 -->
+    <color name="primary">#FF6200EE</color>
+    <color name="primary_dark">#FF3700B3</color>
+    <color name="primary_light">#FFBB86FC</color>
+    
+    <!-- 强调色 -->
+    <color name="accent">#FF03DAC5</color>
+    <color name="accent_dark">#FF018786</color>
+    
+    <!-- 文本颜色 -->
+    <color name="primary_text">#FF000000</color>
+    <color name="secondary_text">#FF666666</color>
+    
+    <!-- 背景色 -->
+    <color name="background">#FFFFFFFF</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="background_dark">#FF121212</color>
+    
+    <!-- 状态颜色 -->
+    <color name="status_pending">#FFFF9800</color>  <!-- 橙色 -->
+    <color name="status_running">#FF2196F3</color>  <!-- 蓝色 -->
+    <color name="status_completed">#FF4CAF50</color>  <!-- 绿色 -->
+    <color name="status_failed">#FFF44336</color>  <!-- 红色 -->
+    <color name="status_cancelled">#FF9E9E9E</color>  <!-- 灰色 -->
+    
+    <!-- 日志级别颜色 -->
+    <color name="info">#FF2196F3</color>  <!-- 蓝色 -->
+    <color name="warning">#FFFF9800</color>  <!-- 橙色 -->
+    <color name="error">#FFF44336</color>  <!-- 红色 -->
+    <color name="debug">#FF9C27B0</color>  <!-- 紫色 -->
+    
+    <!-- 透明度 -->
+    <color name="overlay">#80000000</color>  <!-- 50% 黑色 -->
+    <color name="scrim">#33000000</color>  <!-- 20% 黑色 -->
+
+</resources>

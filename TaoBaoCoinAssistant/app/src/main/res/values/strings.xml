@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    字符串资源文件
+    定义应用使用的所有字符串
+-->
+<resources>
+    <!-- 应用名称 -->
+    <string name="app_name">淘金币助手</string>
+    
+    <!-- 主界面 -->
+    <string name="start_tasks">开始任务</string>
+    <string name="stop_tasks">停止任务</string>
+    <string name="settings">设置</string>
+    <string name="logs">日志</string>
+    <string name="no_tasks">暂无任务，请添加任务</string>
+    
+    <!-- 设置界面 -->
+    <string name="settings_title">设置</string>
+    <string name="auto_start">自动启动</string>
+    <string name="auto_start_summary">开启后，应用将自动执行任务</string>
+    <string name="notifications">通知</string>
+    <string name="notifications_summary">显示任务执行通知</string>
+    <string name="anti_detection_level">反检测级别</string>
+    <string name="anti_detection_level_summary">级别越高，模拟越真实（但速度越慢）</string>
+    <string name="task_interval">任务执行间隔</string>
+    <string name="task_interval_summary">设置任务之间的间隔时间</string>
+    <string name="clear_data">清除数据</string>
+    <string name="clear_data_summary">清除所有任务和日志数据</string>
+    <string name="about">关于</string>
+    <string name="about_summary">淘金币助手 v1.0</string>
+    
+    <!-- 日志界面 -->
+    <string name="logs_title">执行日志</string>
+    <string name="no_logs">暂无日志</string>
+    <string name="clear_logs">清除日志</string>
+    
+    <!-- 权限 -->
+    <string name="permission_required">需要权限</string>
+    <string name="accessibility_permission_message">需要开启无障碍服务才能使用自动化功能</string>
+    <string name="go_to_settings">去设置</string>
+    <string name="cancel">取消</string>
+    
+    <!-- 消息 -->
+    <string name="task_completed">任务完成</string>
+    <string name="task_failed">任务失败</string>
+    <string name="task_executing">任务执行中...</string>
+    
+    <!-- 任务类型 -->
+    <string name="task_type_browse">浏览</string>
+    <string name="task_type_click">点击</string>
+    <string name="task_type_search">搜索</string>
+    
+    <!-- 任务状态 -->
+    <string name="task_status_pending">待执行</string>
+    <string name="task_status_running">执行中</string>
+    <string name="task_status_completed">已完成</string>
+    <string name="task_status_failed">失败</string>
+    <string name="task_status_cancelled">已取消</string>
+
+</resources>
